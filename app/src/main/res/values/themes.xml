@@ -1,9 +1,42 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Lab3Mobile" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.Lab3Mobile"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Основные цвета -->
+        <item name="colorPrimary">@color/recipe_primary</item>
+        <item name="colorOnPrimary">@color/recipe_on_primary</item>
+
+        <!-- Дополнительные цвета -->
+        <item name="colorSecondary">@color/recipe_secondary</item>
+        <item name="colorOnSecondary">@color/recipe_on_secondary</item>
+
+        <!-- Цвета фона -->
+        <item name="android:colorBackground">@color/recipe_background</item>
+        <item name="colorOnBackground">@color/recipe_on_background</item>
+
+        <!-- Цвета поверхностей -->
+        <item name="colorSurface">@color/recipe_surface</item>
+        <item name="colorOnSurface">@color/recipe_on_surface</item>
+
+        <!-- Цвета контейнеров -->
+        <item name="colorPrimaryContainer">@color/recipe_accent_background</item>
+        <item name="colorOnPrimaryContainer">@color/recipe_accent_text</item>
+
+        <!-- Вторичный текст и границы -->
+        <item name="colorOnSurfaceVariant">@color/recipe_text_secondary</item>
+        <item name="colorOutline">@color/recipe_outline</item>
+
+        <!-- Фон окна приложения -->
+        <item name="android:windowBackground">@color/recipe_background</item>
+
+        <!-- Запрет автоматического преобразования цветов -->
+        <item name="android:forceDarkAllowed">false</item>
+
     </style>
 
-    <style name="Theme.Lab3Mobile" parent="Base.Theme.Lab3Mobile" />
+    <style name="Theme.Lab3Mobile"
+        parent="Base.Theme.Lab3Mobile" />
+
 </resources>

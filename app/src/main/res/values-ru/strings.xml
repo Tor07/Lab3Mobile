@@ -1,5 +1,44 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <!-- Название приложения -->
+    <string name="app_name">30 дней рецептов</string>
+
+    <!-- Главный экран -->
+    <string name="main_title">30 дней рецептов</string>
+    <string name="main_subtitle">Новое блюдо каждый день</string>
+
+    <!-- Карточка рецепта -->
+    <string name="day_format">День %1$d</string>
+    <string name="cooking_time_format">%1$d мин</string>
+
+    <!-- Количество порций -->
+    <plurals name="servings_format">
+        <item quantity="one">%1$d порция</item>
+        <item quantity="few">%1$d порции</item>
+        <item quantity="many">%1$d порций</item>
+        <item quantity="other">%1$d порции</item>
+    </plurals>
+
+    <!-- Экран подробного рецепта -->
+    <string name="detail_title">Рецепт дня</string>
+    <string name="ingredients_title">Ингредиенты</string>
+    <string name="instructions_title">Приготовление</string>
+    <string name="cooking_time_title">Время приготовления</string>
+    <string name="servings_title">Количество порций</string>
+    <string name="chilling_required">Требуется дополнительное время для охлаждения</string>
+
+    <!-- Навигация -->
+    <string name="navigate_back">Назад</string>
+
+    <!-- Специальные возможности -->
+    <string name="recipe_image_description">Фотография блюда: %1$s</string>
+    <string name="open_recipe_description">Открыть рецепт: %1$s</string>
+
+    <!-- Сообщения об ошибках -->
+    <string name="recipe_not_found">Рецепт не найден</string>
+
+
     <string name="recipe_01_title">Овсяная каша с ягодами</string>
     <string name="recipe_01_short">Сытный завтрак с ягодами и мёдом.</string>
     <string name="recipe_01_ingredients">Хлопья — 100 г\nмолоко — 250 мл\nягоды — 100 г\nмёд — 1 ст. л.</string>

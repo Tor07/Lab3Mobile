@@ -1,3 +1,160 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Lab3Mobile</string>
+
+    <!-- Название приложения -->
+    <string name="app_name">30 Days of Recipes</string>
+
+    <!-- Главный экран -->
+    <string name="main_title">30 Days of Recipes</string>
+    <string name="main_subtitle">A new dish every day</string>
+
+    <!-- Карточка рецепта -->
+    <string name="day_format">Day %1$d</string>
+    <string name="cooking_time_format">%1$d min</string>
+
+    <!-- Количество порций -->
+    <plurals name="servings_format">
+        <item quantity="one">%1$d serving</item>
+        <item quantity="other">%1$d servings</item>
+    </plurals>
+
+    <!-- Экран подробного рецепта -->
+    <string name="detail_title">Recipe of the Day</string>
+    <string name="ingredients_title">Ingredients</string>
+    <string name="instructions_title">Instructions</string>
+    <string name="cooking_time_title">Cooking time</string>
+    <string name="servings_title">Servings</string>
+    <string name="chilling_required">Additional chilling time required</string>
+
+    <!-- Навигация -->
+    <string name="navigate_back">Go back</string>
+
+    <!-- Специальные возможности -->
+    <string name="recipe_image_description">Photo of %1$s</string>
+    <string name="open_recipe_description">Open recipe: %1$s</string>
+
+    <!-- Сообщения об ошибках -->
+    <string name="recipe_not_found">Recipe not found</string>
+
+
+    <string name="recipe_01_title">Berry oatmeal</string>
+    <string name="recipe_01_short">A hearty breakfast with berries and honey.</string>
+    <string name="recipe_01_ingredients">Oats — 100 g\nmilk — 250 ml\nberries — 100 g\nhoney — 1 tbsp.</string>
+    <string name="recipe_01_full">Bring milk to a boil. Add oats and simmer for 5–7 minutes. Serve with berries and honey.</string>
+    <string name="recipe_02_title">Carbonara</string>
+    <string name="recipe_02_short">Creamy pasta with cheese and bacon.</string>
+    <string name="recipe_02_ingredients">Spaghetti — 200 g\nbacon — 100 g\neggs — 2\nParmesan — 60 g\npepper.</string>
+    <string name="recipe_02_full">Cook pasta and fry bacon. Mix eggs and cheese. Toss with hot pasta and bacon, gently heating to 71 °C.</string>
+    <string name="recipe_03_title">Greek salad</string>
+    <string name="recipe_03_short">Fresh vegetables, feta and olives.</string>
+    <string name="recipe_03_ingredients">Tomatoes — 2\ncucumber — 1\nfeta — 100 g\nolives — 50 g\noil — 2 tbsp.</string>
+    <string name="recipe_03_full">Chop vegetables. Add feta and olives. Dress with oil and toss.</string>
+    <string name="recipe_04_title">Vegetable omelette</string>
+    <string name="recipe_04_short">A quick breakfast with vegetables.</string>
+    <string name="recipe_04_ingredients">Eggs — 3\nmilk — 50 ml\npepper — 1\ntomato — 1\noil.</string>
+    <string name="recipe_04_full">Fry chopped vegetables. Whisk eggs with milk. Pour over vegetables and cook covered until set.</string>
+    <string name="recipe_05_title">Teriyaki chicken</string>
+    <string name="recipe_05_short">Chicken in a sweet and salty sauce.</string>
+    <string name="recipe_05_ingredients">Chicken — 400 g\nsoy sauce — 3 tbsp\nhoney — 1 tbsp\nginger\nrice — 150 g.</string>
+    <string name="recipe_05_full">Cook rice. Fry chicken pieces, add sauce, honey and ginger. Cook chicken to 74 °C and serve with rice.</string>
+    <string name="recipe_06_title">Cottage cheese pancakes</string>
+    <string name="recipe_06_short">Golden cottage cheese pancakes.</string>
+    <string name="recipe_06_ingredients">Cottage cheese — 400 g\negg — 1\nflour — 60 g\nsugar — 30 g\noil.</string>
+    <string name="recipe_06_full">Mix cheese, egg, sugar and flour. Shape patties and fry both sides until cooked through.</string>
+    <string name="recipe_07_title">Borscht</string>
+    <string name="recipe_07_short">A hearty beetroot soup.</string>
+    <string name="recipe_07_ingredients">Stock — 1.5 L\nbeets — 2\npotatoes — 3\ncabbage — 200 g\ncarrot\nonion\ntomato paste.</string>
+    <string name="recipe_07_full">Boil stock with potatoes and cabbage. Sauté beets, carrot and onion with paste. Combine and simmer until tender.</string>
+    <string name="recipe_08_title">Caesar salad</string>
+    <string name="recipe_08_short">Crisp salad with chicken.</string>
+    <string name="recipe_08_ingredients">Chicken — 300 g\nromaine — 150 g\ncroutons — 50 g\nParmesan — 40 g\nCaesar dressing.</string>
+    <string name="recipe_08_full">Cook chicken to 74 °C. Slice chicken and lettuce. Add croutons, cheese and dressing.</string>
+    <string name="recipe_09_title">Margherita pizza</string>
+    <string name="recipe_09_short">Pizza with tomatoes and mozzarella.</string>
+    <string name="recipe_09_ingredients">Pizza dough — 300 g\ntomato sauce — 100 g\nmozzarella — 150 g\nbasil.</string>
+    <string name="recipe_09_full">Roll dough, spread sauce and add cheese. Bake at 220 °C for 12–18 minutes. Add basil.</string>
+    <string name="recipe_10_title">Mushroom soup</string>
+    <string name="recipe_10_short">Smooth and creamy mushroom soup.</string>
+    <string name="recipe_10_ingredients">Mushrooms — 400 g\nonion — 1\nstock — 500 ml\ncream — 150 ml.</string>
+    <string name="recipe_10_full">Fry onion and mushrooms. Add stock and simmer 15 minutes. Blend, add cream and heat.</string>
+    <string name="recipe_11_title">Crepes</string>
+    <string name="recipe_11_short">Thin homemade crepes.</string>
+    <string name="recipe_11_ingredients">Milk — 500 ml\nflour — 200 g\neggs — 2\noil — 2 tbsp.</string>
+    <string name="recipe_11_full">Whisk eggs and milk, add flour and oil. Pour a thin layer into a hot pan. Cook both sides.</string>
+    <string name="recipe_12_title">Salmon with vegetables</string>
+    <string name="recipe_12_short">Baked fish with vegetables.</string>
+    <string name="recipe_12_ingredients">Salmon — 400 g\nbroccoli — 200 g\ncarrot — 1\nlemon\noil.</string>
+    <string name="recipe_12_full">Chop vegetables and place beside fish. Add oil and lemon. Bake at 200 °C until fish reaches 63 °C.</string>
+    <string name="recipe_13_title">Mushroom risotto</string>
+    <string name="recipe_13_short">Creamy rice with mushrooms.</string>
+    <string name="recipe_13_ingredients">Arborio rice — 200 g\nmushrooms — 200 g\nstock — 700 ml\nonion\nParmesan — 40 g.</string>
+    <string name="recipe_13_full">Fry onion, mushrooms and rice. Gradually add hot stock, stirring until rice is tender. Stir in cheese.</string>
+    <string name="recipe_14_title">Shakshuka</string>
+    <string name="recipe_14_short">Eggs in a spiced tomato sauce.</string>
+    <string name="recipe_14_ingredients">Eggs — 4\ntomatoes — 400 g\npepper — 1\nonion\npaprika.</string>
+    <string name="recipe_14_full">Fry onion and pepper. Add tomatoes and paprika, simmer 10 minutes. Make wells, add eggs and cover until set.</string>
+    <string name="recipe_15_title">Chicken pilaf</string>
+    <string name="recipe_15_short">Fragrant rice with chicken and carrots.</string>
+    <string name="recipe_15_ingredients">Rice — 300 g\nchicken — 400 g\ncarrots — 2\nonion\ncumin\nwater — 600 ml.</string>
+    <string name="recipe_15_full">Fry chicken and vegetables. Add rice, cumin and water. Cover and cook until rice is tender and chicken reaches 74 °C.</string>
+    <string name="recipe_16_title">Pumpkin soup</string>
+    <string name="recipe_16_short">Velvety pumpkin soup.</string>
+    <string name="recipe_16_ingredients">Pumpkin — 600 g\nonion\nstock — 500 ml\ncream — 100 ml.</string>
+    <string name="recipe_16_full">Fry onion, add pumpkin cubes and stock. Simmer until tender. Blend and add cream.</string>
+    <string name="recipe_17_title">Avocado toast</string>
+    <string name="recipe_17_short">Crunchy toast with avocado.</string>
+    <string name="recipe_17_ingredients">Bread — 2 slices\navocado — 1\nlemon juice — 1 tsp\nsalt.</string>
+    <string name="recipe_17_full">Toast bread. Mash avocado with lemon juice and salt. Spread on toast.</string>
+    <string name="recipe_18_title">Lasagna</string>
+    <string name="recipe_18_short">Layered pasta with meat sauce.</string>
+    <string name="recipe_18_ingredients">Lasagna sheets — 250 g\nmince — 500 g\ntomatoes — 400 g\nbéchamel — 400 ml\ncheese — 150 g.</string>
+    <string name="recipe_18_full">Brown mince and simmer with tomatoes. Layer sheets, meat sauce and béchamel. Top with cheese and bake at 180 °C for about 40 minutes until center reaches 74 °C.</string>
+    <string name="recipe_19_title">Beetroot salad</string>
+    <string name="recipe_19_short">A vegetable salad with beetroot.</string>
+    <string name="recipe_19_ingredients">Beets — 2\npotatoes — 3\ncarrots — 2\npickles — 2\noil.</string>
+    <string name="recipe_19_full">Boil root vegetables until tender, cool and peel. Dice with pickles and dress with oil.</string>
+    <string name="recipe_20_title">Potato wedges</string>
+    <string name="recipe_20_short">Crispy seasoned potato wedges.</string>
+    <string name="recipe_20_ingredients">Potatoes — 600 g\noil — 2 tbsp\npaprika\ngarlic\nsalt.</string>
+    <string name="recipe_20_full">Cut potatoes into wedges. Toss with oil and spices. Bake at 210 °C for 30–35 minutes, turning once.</string>
+    <string name="recipe_21_title">Chicken patties</string>
+    <string name="recipe_21_short">Juicy homemade chicken patties.</string>
+    <string name="recipe_21_ingredients">Ground chicken — 400 g\negg — 1\nonion\nbreadcrumbs — 50 g\noil.</string>
+    <string name="recipe_21_full">Mix chicken, egg, onion and crumbs. Shape patties. Fry both sides until center reaches 74 °C.</string>
+    <string name="recipe_22_title">Salmon poke bowl</string>
+    <string name="recipe_22_short">A rice bowl with fish and vegetables.</string>
+    <string name="recipe_22_ingredients">Rice — 150 g\nsalmon — 250 g\ncucumber\navocado\nsoy sauce.</string>
+    <string name="recipe_22_full">Cook rice and salmon to 63 °C. Slice vegetables, arrange everything in bowls and add sauce.</string>
+    <string name="recipe_23_title">French onion soup</string>
+    <string name="recipe_23_short">Fragrant soup with cheesy toast.</string>
+    <string name="recipe_23_ingredients">Onions — 600 g\nstock — 800 ml\nbutter — 40 g\nbread\ncheese — 100 g.</string>
+    <string name="recipe_23_full">Cook onions slowly in butter for 35 minutes. Add stock and simmer 15 minutes. Serve with toast and melted cheese.</string>
+    <string name="recipe_24_title">Vegetable stew</string>
+    <string name="recipe_24_short">Slow-cooked seasonal vegetables.</string>
+    <string name="recipe_24_ingredients">Zucchini — 1\neggplant — 1\npepper — 1\ntomatoes — 3\nonion\noil.</string>
+    <string name="recipe_24_full">Chop vegetables. Fry onion and eggplant, add remaining vegetables. Cover and simmer 25 minutes.</string>
+    <string name="recipe_25_title">Homemade burger</string>
+    <string name="recipe_25_short">A burger with a juicy beef patty.</string>
+    <string name="recipe_25_ingredients">Ground beef — 300 g\nbuns — 2\ncheese — 2 slices\ntomato\nlettuce\nsauce.</string>
+    <string name="recipe_25_full">Shape patties and cook to 71 °C. Toast buns. Assemble with cheese, vegetables and sauce.</string>
+    <string name="recipe_26_title">Pasta Bolognese</string>
+    <string name="recipe_26_short">Pasta with a rich meat sauce.</string>
+    <string name="recipe_26_ingredients">Pasta — 250 g\nmince — 400 g\ntomatoes — 400 g\nonion\ncarrot.</string>
+    <string name="recipe_26_full">Fry onion, carrot and mince. Add tomatoes and simmer 40 minutes. Cook pasta and toss with sauce.</string>
+    <string name="recipe_27_title">Banana pancakes</string>
+    <string name="recipe_27_short">Fluffy banana pancakes.</string>
+    <string name="recipe_27_ingredients">Banana — 1\negg — 1\nmilk — 150 ml\nflour — 120 g\nbaking powder — 1 tsp.</string>
+    <string name="recipe_27_full">Mash banana. Mix with egg, milk, flour and baking powder. Fry small portions on both sides.</string>
+    <string name="recipe_28_title">Apple sponge cake</string>
+    <string name="recipe_28_short">A light sponge cake with apples.</string>
+    <string name="recipe_28_ingredients">Apples — 3\neggs — 3\nsugar — 150 g\nflour — 150 g.</string>
+    <string name="recipe_28_full">Whisk eggs and sugar, fold in flour. Place apples in a pan and pour over batter. Bake at 180 °C for 35–40 minutes.</string>
+    <string name="recipe_29_title">Chocolate brownies</string>
+    <string name="recipe_29_short">A rich chocolate dessert.</string>
+    <string name="recipe_29_ingredients">Chocolate — 150 g\nbutter — 100 g\neggs — 2\nsugar — 120 g\nflour — 70 g.</string>
+    <string name="recipe_29_full">Melt chocolate and butter. Mix in eggs, sugar and flour. Bake at 175 °C for 25–30 minutes until set.</string>
+    <string name="recipe_30_title">Tiramisu</string>
+    <string name="recipe_30_short">Coffee dessert with mascarpone.</string>
+    <string name="recipe_30_ingredients">Mascarpone — 250 g\ncream — 200 ml\nladyfingers — 200 g\ncoffee — 200 ml\nsugar — 40 g\ncocoa.</string>
+    <string name="recipe_30_full">Whip cream with sugar and fold in mascarpone. Dip biscuits in cooled coffee. Layer biscuits and cream. Chill at least 4 hours and dust with cocoa.</string>
 </resources>
