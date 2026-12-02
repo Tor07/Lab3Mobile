@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/detailRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/recipe_background"
+    tools:context=".RecipeDetailActivity">
+
+    <!-- Панель навигации -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/detailToolbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/toolbar_height"
+        android:background="@color/recipe_background"
+        app:title="@string/detail_title"
+        app:titleTextColor="@color/recipe_primary"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:navigationContentDescription="@string/navigate_back" />
+
+    <!-- Прокручиваемое содержимое рецепта -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/detailScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/spacing_none"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:scrollbars="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Фотография блюда -->
+            <ImageView
+                android:id="@+id/detailImage"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/detail_image_height"
+                android:scaleType="centerCrop"
+                tools:src="@drawable/recipe_01" />
+
+            <!-- Основная информация -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/detail_content_padding">
+
+                <!-- Номер дня -->
+                <TextView
+                    android:id="@+id/detailDay"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_day_badge"
+                    android:paddingStart="@dimen/spacing_md"
+                    android:paddingEnd="@dimen/spacing_md"
+                    android:paddingTop="@dimen/spacing_xs"
+                    android:paddingBottom="@dimen/spacing_xs"
+                    android:textColor="@color/recipe_accent_text"
+                    android:textSize="@dimen/text_size_small"
+                    android:textStyle="bold"
+                    tools:text="День 1" />
+
+                <!-- Название блюда -->
+                <TextView
+                    android:id="@+id/detailRecipeTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_md"
+                    android:textColor="@color/recipe_on_background"
+                    android:textSize="@dimen/text_size_headline"
+                    android:textStyle="bold"
+                    android:accessibilityHeading="true"
+                    tools:text="@string/recipe_01_title" />
+
+                <!-- Краткое описание -->
+                <TextView
+                    android:id="@+id/detailShortDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_sm"
+                    android:textColor="@color/recipe_text_secondary"
+                    android:textSize="@dimen/text_size_body"
+                    tools:text="@string/recipe_01_short" />
+
+                <!-- Время приготовления и порции -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_xl"
+                    android:orientation="horizontal"
+                    android:baselineAligned="false">
+
+                    <!-- Время приготовления -->
+                    <LinearLayout
+                        android:layout_width="@dimen/spacing_none"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="@dimen/spacing_xs"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:background="@drawable/bg_day_badge"
+                        android:padding="@dimen/spacing_md">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:text="@string/cooking_time_title"
+                            android:textColor="@color/recipe_accent_text"
+                            android:textSize="@dimen/text_size_caption" />
+
+                        <TextView
+                            android:id="@+id/detailCookingTime"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_xs"
+                            android:gravity="center"
+                            android:textColor="@color/recipe_accent_text"
+                            android:textSize="@dimen/text_size_subtitle"
+                            android:textStyle="bold"
+                            tools:text="15 мин" />
+
+                    </LinearLayout>
+
+                    <!-- Количество порций -->
+                    <LinearLayout
+                        android:layout_width="@dimen/spacing_none"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:layout_marginStart="@dimen/spacing_xs"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:background="@drawable/bg_day_badge"
+                        android:padding="@dimen/spacing_md">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:text="@string/servings_title"
+                            android:textColor="@color/recipe_accent_text"
+                            android:textSize="@dimen/text_size_caption" />
+
+                        <TextView
+                            android:id="@+id/detailServings"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_xs"
+                            android:gravity="center"
+                            android:textColor="@color/recipe_accent_text"
+                            android:textSize="@dimen/text_size_subtitle"
+                            android:textStyle="bold"
+                            tools:text="2 порции" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- Примечание о времени охлаждения -->
+                <TextView
+                    android:id="@+id/detailChillingNote"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_md"
+                    android:text="@string/chilling_required"
+                    android:textColor="@color/recipe_text_secondary"
+                    android:textSize="@dimen/text_size_small"
+                    android:visibility="gone" />
+
+                <!-- Разделитель -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/divider_height"
+                    android:layout_marginTop="@dimen/section_spacing"
+                    android:background="@color/recipe_outline"
+                    android:importantForAccessibility="no" />
+
+                <!-- Заголовок ингредиентов -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/section_spacing"
+                    android:text="@string/ingredients_title"
+                    android:textColor="@color/recipe_on_background"
+                    android:textSize="@dimen/text_size_title"
+                    android:textStyle="bold"
+                    android:accessibilityHeading="true" />
+
+                <!-- Список ингредиентов -->
+                <TextView
+                    android:id="@+id/detailIngredients"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_md"
+                    android:textColor="@color/recipe_on_background"
+                    android:textSize="@dimen/text_size_body"
+                    android:lineSpacingExtra="@dimen/spacing_xs"
+                    tools:text="@string/recipe_01_ingredients" />
+
+                <!-- Разделитель -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/divider_height"
+                    android:layout_marginTop="@dimen/section_spacing"
+                    android:background="@color/recipe_outline"
+                    android:importantForAccessibility="no" />
+
+                <!-- Заголовок инструкции -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/section_spacing"
+                    android:text="@string/instructions_title"
+                    android:textColor="@color/recipe_on_background"
+                    android:textSize="@dimen/text_size_title"
+                    android:textStyle="bold"
+                    android:accessibilityHeading="true" />
+
+                <!-- Полное описание приготовления -->
+                <TextView
+                    android:id="@+id/detailInstructions"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_md"
+                    android:layout_marginBottom="@dimen/spacing_lg"
+                    android:textColor="@color/recipe_on_background"
+                    android:textSize="@dimen/text_size_body"
+                    android:lineSpacingExtra="@dimen/spacing_xs"
+                    tools:text="@string/recipe_01_full" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>
