@@ -1,7 +1,7 @@
 package com.tor07.lab3mobile
 
+import android.content.Intent
 import android.os.Bundle
-import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -21,7 +21,18 @@ class MainActivity : AppCompatActivity() {
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
 
-        // Обработка системных отступов
+        // Настройка системных отступов
+        setupWindowInsets()
+
+        // Настройка списка рецептов
+        setupRecyclerView()
+    }
+
+    /**
+     * Учитывает системные панели Android.
+     */
+    private fun setupWindowInsets() {
+
         ViewCompat.setOnApplyWindowInsetsListener(
             findViewById(R.id.main)
         ) { view, insets ->
@@ -39,9 +50,6 @@ class MainActivity : AppCompatActivity() {
 
             insets
         }
-
-        // Настройка списка рецептов
-        setupRecyclerView()
     }
 
     /**
@@ -67,17 +75,32 @@ class MainActivity : AppCompatActivity() {
 
         // Подключение адаптера
         recyclerView.adapter = TipAdapter(tips) { tip ->
-
-            // Временная проверка обработки нажатия
-            Toast.makeText(
-                this,
-                getString(tip.titleResId),
-                Toast.LENGTH_SHORT
-            ).show()
+            openRecipeDetail(tip)
         }
 
-        // Размер RecyclerView не зависит
-        // от содержимого отдельных карточек
+        // Оптимизация работы RecyclerView
         recyclerView.setHasFixedSize(true)
+    }
+
+    /**
+     * Открывает экран подробного рецепта.
+     *
+     * @param tip выбранный пользователем рецепт.
+     */
+    private fun openRecipeDetail(tip: Tip) {
+
+        val intent = Intent(
+            this,
+            RecipeDetailActivity::class.java
+        )
+
+        // Передача номера выбранного рецепта
+        intent.putExtra(
+            RecipeDetailActivity.EXTRA_RECIPE_DAY,
+            tip.day
+        )
+
+        // Запуск экрана подробного рецепта
+        startActivity(intent)
     }
 }
