@@ -20,6 +20,11 @@ class MainActivity : AppCompatActivity() {
 
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
+        // Обозначение заголовка для служб доступности
+        ViewCompat.setAccessibilityHeading(
+            findViewById(R.id.mainTitle),
+            true
+        )
 
         // Настройка системных отступов
         setupWindowInsets()

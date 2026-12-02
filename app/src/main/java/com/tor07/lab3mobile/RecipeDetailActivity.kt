@@ -30,6 +30,21 @@ class RecipeDetailActivity : AppCompatActivity() {
 
         enableEdgeToEdge()
         setContentView(R.layout.activity_recipe_detail)
+        // Обозначение заголовков для служб доступности
+        ViewCompat.setAccessibilityHeading(
+            findViewById(R.id.detailRecipeTitle),
+            true
+        )
+
+        ViewCompat.setAccessibilityHeading(
+            findViewById(R.id.detailIngredientsTitle),
+            true
+        )
+
+        ViewCompat.setAccessibilityHeading(
+            findViewById(R.id.detailInstructionsTitle),
+            true
+        )
 
         // Настройка системных отступов
         setupWindowInsets()

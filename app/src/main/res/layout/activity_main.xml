@@ -6,7 +6,6 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@color/recipe_background"
     tools:context=".MainActivity">
 
     <!-- Заголовок приложения -->
@@ -26,8 +25,7 @@
             android:text="@string/main_title"
             android:textColor="@color/recipe_primary"
             android:textSize="@dimen/text_size_headline"
-            android:textStyle="bold"
-            android:accessibilityHeading="true" />
+            android:textStyle="bold" />
 
         <TextView
             android:id="@+id/mainSubtitle"
@@ -44,7 +42,7 @@
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recipeRecyclerView"
         android:layout_width="match_parent"
-        android:layout_height="@dimen/spacing_none"
+        android:layout_height="0dp"
         android:layout_weight="1"
         android:paddingTop="@dimen/spacing_sm"
         android:paddingBottom="@dimen/spacing_lg"

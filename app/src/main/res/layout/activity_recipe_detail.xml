@@ -7,7 +7,6 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@color/recipe_background"
     tools:context=".RecipeDetailActivity">
 
     <!-- Панель навигации -->
@@ -25,7 +24,7 @@
     <androidx.core.widget.NestedScrollView
         android:id="@+id/detailScrollView"
         android:layout_width="match_parent"
-        android:layout_height="@dimen/spacing_none"
+        android:layout_height="0dp"
         android:layout_weight="1"
         android:fillViewport="true"
         android:scrollbars="vertical">
@@ -41,6 +40,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="@dimen/detail_image_height"
                 android:scaleType="centerCrop"
+                android:contentDescription="@null"
                 tools:src="@drawable/recipe_01" />
 
             <!-- Основная информация -->
@@ -74,7 +74,6 @@
                     android:textColor="@color/recipe_on_background"
                     android:textSize="@dimen/text_size_headline"
                     android:textStyle="bold"
-                    android:accessibilityHeading="true"
                     tools:text="@string/recipe_01_title" />
 
                 <!-- Краткое описание -->
@@ -182,14 +181,14 @@
 
                 <!-- Заголовок ингредиентов -->
                 <TextView
+                    android:id="@+id/detailIngredientsTitle"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="@dimen/section_spacing"
                     android:text="@string/ingredients_title"
                     android:textColor="@color/recipe_on_background"
                     android:textSize="@dimen/text_size_title"
-                    android:textStyle="bold"
-                    android:accessibilityHeading="true" />
+                    android:textStyle="bold" />
 
                 <!-- Список ингредиентов -->
                 <TextView
@@ -212,14 +211,14 @@
 
                 <!-- Заголовок инструкции -->
                 <TextView
+                    android:id="@+id/detailInstructionsTitle"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="@dimen/section_spacing"
                     android:text="@string/instructions_title"
                     android:textColor="@color/recipe_on_background"
                     android:textSize="@dimen/text_size_title"
-                    android:textStyle="bold"
-                    android:accessibilityHeading="true" />
+                    android:textStyle="bold" />
 
                 <!-- Полное описание приготовления -->
                 <TextView

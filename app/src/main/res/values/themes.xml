@@ -31,8 +31,7 @@
         <!-- Фон окна приложения -->
         <item name="android:windowBackground">@color/recipe_background</item>
 
-        <!-- Запрет автоматического преобразования цветов -->
-        <item name="android:forceDarkAllowed">false</item>
+
 
     </style>
 

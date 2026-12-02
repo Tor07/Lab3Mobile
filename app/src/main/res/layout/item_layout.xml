@@ -61,7 +61,7 @@
                     tools:text="День 1" />
 
                 <Space
-                    android:layout_width="@dimen/spacing_none"
+                    android:layout_width="0dp"
                     android:layout_height="@dimen/spacing_none"
                     android:layout_weight="1" />
 

@@ -33,7 +33,6 @@
 
     <!-- Специальные возможности -->
     <string name="recipe_image_description">Фотография блюда: %1$s</string>
-    <string name="open_recipe_description">Открыть рецепт: %1$s</string>
 
     <!-- Сообщения об ошибках -->
     <string name="recipe_not_found">Рецепт не найден</string>

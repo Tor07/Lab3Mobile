@@ -31,7 +31,6 @@
 
     <!-- Специальные возможности -->
     <string name="recipe_image_description">Photo of %1$s</string>
-    <string name="open_recipe_description">Open recipe: %1$s</string>
 
     <!-- Сообщения об ошибках -->
     <string name="recipe_not_found">Recipe not found</string>
