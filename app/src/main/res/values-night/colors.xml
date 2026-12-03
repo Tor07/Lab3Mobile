@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="recipe_primary">#FFB690</color>
+    <color name="recipe_on_primary">#552000</color>
+
+    <color name="recipe_secondary">#D8C2B5</color>
+    <color name="recipe_on_secondary">#3C2D24</color>
+
+    <color name="recipe_background">#19120E</color>
+    <color name="recipe_surface">#281E18</color>
+
+    <color name="recipe_on_background">#F5E3D8</color>
+    <color name="recipe_on_surface">#F5E3D8</color>
+    <color name="recipe_text_secondary">#CDB9AD</color>
+
+    <color name="recipe_accent_background">#503020</color>
+    <color name="recipe_accent_text">#FFB690</color>
+
+    <color name="recipe_outline">#58463C</color>
+
+</resources>

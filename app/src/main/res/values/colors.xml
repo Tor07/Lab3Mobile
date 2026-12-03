@@ -1,5 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+
+    <!-- Основные цвета приложения -->
+    <color name="recipe_primary">#A64B24</color>
+    <color name="recipe_on_primary">#FFFFFF</color>
+
+    <!-- Дополнительные цвета -->
+    <color name="recipe_secondary">#756257</color>
+    <color name="recipe_on_secondary">#FFFFFF</color>
+
+    <!-- Фон приложения и карточек -->
+    <color name="recipe_background">#FFF8F0</color>
+    <color name="recipe_surface">#FFFFFF</color>
+
+    <!-- Цвета текста -->
+    <color name="recipe_on_background">#30241D</color>
+    <color name="recipe_on_surface">#30241D</color>
+    <color name="recipe_text_secondary">#756257</color>
+
+    <!-- Акцентные элементы -->
+    <color name="recipe_accent_background">#FBE5D5</color>
+    <color name="recipe_accent_text">#843A1B</color>
+
+    <!-- Границы и разделители -->
+    <color name="recipe_outline">#E8D9CC</color>
+
+
+
 </resources>
