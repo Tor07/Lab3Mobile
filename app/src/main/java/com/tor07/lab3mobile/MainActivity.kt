@@ -6,7 +6,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.GridLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 
 /**
@@ -57,8 +57,10 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+
     /**
-     * Инициализирует RecyclerView.
+     * Инициализирует адаптивный список рецептов.
+     * Количество колонок зависит от ширины экрана.
      */
     private fun setupRecyclerView() {
 
@@ -70,12 +72,16 @@ class MainActivity : AppCompatActivity() {
         // Получение данных из репозитория
         val tips = TipRepository.getTips()
 
-        // Вертикальная прокрутка списка
+        // Получение количества колонок из ресурсов
+        val spanCount = resources.getInteger(
+            R.integer.recipe_grid_columns
+        )
+
+        // Настройка адаптивной сетки
         recyclerView.layoutManager =
-            LinearLayoutManager(
+            GridLayoutManager(
                 this,
-                LinearLayoutManager.VERTICAL,
-                false
+                spanCount
             )
 
         // Подключение адаптера
@@ -86,6 +92,7 @@ class MainActivity : AppCompatActivity() {
         // Оптимизация работы RecyclerView
         recyclerView.setHasFixedSize(true)
     }
+
 
     /**
      * Открывает экран подробного рецепта.
